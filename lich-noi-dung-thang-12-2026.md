@@ -9,21 +9,23 @@ Mỗi tuần 1 video dài (thứ Bảy) và 3 Shorts (thứ Ba, thứ Năm, Ch�
 | Ngày | Loại | Tiêu đề |
 | --- | --- | --- |
 | Thứ Ba 1/12 | Shorts | Cầm vợt kiểu này là đập yếu cả đời |
-| Thứ Năm 3/12 | Shorts | Mẹo giao cầu đôi khiến đối thủ bó tay |
-| Thứ Bảy 5/12 | Video dài | 3 lỗi khiến cú đập của bạn yếu xìu |
-| Chủ nhật 6/12 | Shorts | Đập nhảy hay đập đứng? |
-| Thứ Ba 8/12 | Shorts | Đánh đôi: ai đỡ quả giữa sân? |
-| Thứ Năm 10/12 | Shorts | 1 câu nói giúp cặp đôi hết cãi nhau |
-| Thứ Bảy 12/12 | Video dài | Đánh đôi thắng ngay: 4 quy tắc vị trí |
+| Thứ Năm 3/12 | Shorts | Mẹo giao cầu lông đôi khiến đối thủ bó tay |
+| Thứ Bảy 5/12 | Video dài | 3 lỗi khiến cú đập cầu lông của bạn yếu xìu |
+| Chủ nhật 6/12 | Shorts | Vì sao quả cầu lông có đúng 16 chiếc lông? |
+| Thứ Ba 8/12 | Shorts | Đánh cầu lông đôi: ai đỡ quả giữa sân? |
+| Thứ Năm 10/12 | Shorts | Học cú đập của nhà vô địch ĐHTT toàn quốc 2026 |
+| Thứ Bảy 12/12 | Video dài | Đánh cầu lông đôi thắng ngay: 4 quy tắc vị trí |
 | Chủ nhật 13/12 | Shorts | Trả giao cầu sao cho đối thủ bị động |
 | Thứ Ba 15/12 | Shorts | Bước đệm nhỏ: bí mật để không chậm cầu |
-| Thứ Năm 17/12 | Shorts | Lùi về cuối sân đúng cách trong 3 bước |
+| Thứ Năm 17/12 | Shorts | Vì sao bạn luôn chậm khi lùi về cuối sân? |
 | Thứ Bảy 19/12 | Video dài | Bộ chân cầu lông: tập 10 phút mỗi ngày để nhanh hơn |
 | Chủ nhật 20/12 | Shorts | Thử thách 6 góc sân trong 30 giây |
-| Thứ Ba 22/12 | Shorts | Căng dây bao nhiêu kg là vừa? |
-| Thứ Năm 24/12 | Shorts | Cú bỏ nhỏ lưới đối thủ không kịp chạy |
-| Thứ Bảy 26/12 | Video dài | Chọn vợt đầu nặng, cân bằng hay nhẹ đầu? |
+| Thứ Ba 22/12 | Shorts | Vì sao vợt cầu lông căng càng cao càng khó đánh? |
+| Thứ Năm 24/12 | Shorts | Cú bỏ nhỏ cầu lông đối thủ không kịp chạy |
+| Thứ Bảy 26/12 | Video dài | Chọn vợt cầu lông: đầu nặng, cân bằng hay nhẹ đầu? |
 | Chủ nhật 27/12 | Shorts | Tổng kết tháng: bạn đã tiến bộ chưa? |
+
+Tiêu đề đã gắn từ khóa người Việt hay tìm ("cầu lông", "vợt cầu lông", "đánh cầu lông đôi") theo số liệu vidIQ ngày 2/12. Mỗi Shorts nhớ đăng lại lên TikTok và Facebook Reels.
 
 ## Tuần 1: Đập cầu mạnh hơn
 
@@ -41,19 +43,19 @@ Tuần mở màn dùng chủ đề ai cũng muốn giỏi nhất là cú đập,
 
 Dùng nguyên kịch bản Shorts mẫu trong [Hướng dẫn viết kịch bản](huong-dan-viet-kich-ban.md).
 
-### Video dài 5/12: 3 lỗi khiến cú đập của bạn yếu xìu
+### Video dài 5/12: 3 lỗi khiến cú đập cầu lông của bạn yếu xìu
 
 Dùng nguyên kịch bản video dài mẫu trong [Hướng dẫn viết kịch bản](huong-dan-viet-kich-ban.md). Hai Shorts trước đó dẫn dắt người xem tới video này, nên ở cuối mỗi Shorts hãy nói "Thứ Bảy có video đầy đủ về cú đập".
 
 - **Mô tả:** "3 lỗi phổ biến nhất khi đập cầu và bài tập 10 phút mỗi ngày để sửa trong 7 ngày. #caulong #badminton #dapcau"
 - **Bình luận ghim:** "Bạn mắc lỗi số mấy? Mình trả lời từng bình luận."
 
-### Shorts 6/12: Đập nhảy hay đập đứng?
+### Shorts 6/12: Vì sao quả cầu lông có đúng 16 chiếc lông?
 
-- **0–3s:** cắt đôi hai cú đập cạnh nhau. "Cú nào mạnh hơn? Đoán trước đi."
-- **3–20s:** "Đập nhảy có góc dốc hơn, nhưng nếu chưa vững bộ chân, đập đứng lại nhanh và chính xác hơn."
-- **20–30s:** "Người mới: đập đứng trước 1 tháng, rồi mới tập nhảy."
-- **Kết:** "Bạn đoán trúng không? Bình luận kết quả nhé." Nhắc video dài hôm qua.
+- **0–3s:** cận quả cầu, đếm nhanh từng chiếc lông trên màn hình. "Vì sao quả cầu nào cũng có đúng 16 chiếc lông?"
+- **3–20s:** "Ít lông hơn thì cầu bay lắc và rơi không đều. Nhiều hơn thì cầu nặng và chậm. 16 chiếc xếp đều vòng tròn giúp cầu tự xoay và luôn quay đầu về phía trước."
+- **20–30s:** thả một quả cầu bị gãy lông và một quả lành cạnh nhau, quay chậm cho thấy quả gãy bay lệch.
+- **Kết:** "Bạn có biết điều này không? Bình luận 'biết' hoặc 'giờ mới biết'." Nhắc video dài hôm qua về cú đập.
 
 ## Tuần 2: Đánh đôi thông minh
 
@@ -66,14 +68,15 @@ Phần lớn người chơi phong trào đánh đôi, nên chủ đề này dễ
 - **20–30s:** "Thống nhất trước khi vào trận, khỏi cãi nhau."
 - **Kết:** "Gắn ngay đồng đội hay đứng nhìn của bạn vào đây."
 
-### Shorts 10/12: 1 câu nói giúp cặp đôi hết cãi nhau
+### Shorts 10/12: Học cú đập của nhà vô địch ĐHTT toàn quốc 2026
 
-- **0–3s:** cảnh hai người cãi nhau sau khi mất điểm (diễn hài).
-- **3–20s:** "Hãy hô 'của tôi' hoặc 'của bạn' trước mỗi quả khó. Chỉ một câu, mất ít điểm hẳn."
-- **20–30s:** cảnh hai người hô và ăn điểm đẹp.
-- **Kết:** "Cặp của bạn hay cãi vì quả nào nhất? Kể mình nghe."
+- **0–3s:** chữ lớn "ĐHTT 2026" và cảnh mình đập cầu. "Nhà vô địch Đại hội đập mạnh nhờ đúng 1 chi tiết."
+- **3–20s:** mình tự làm lại động tác, chỉ ra điểm then chốt (ví dụ xoay hông trước khi vung tay). Chỉ dùng cảnh tự quay, không dùng hình của đài truyền hình.
+- **20–30s:** so sánh cú đập thường và cú đập có chi tiết đó, quay chậm.
+- **Kết:** "Bạn cổ vũ tay vợt nào ở Đại hội? Bình luận tên nhé."
+- **Ghi chú:** trước khi quay, xem kết quả chung kết môn cầu lông và nêu đúng tên tay vợt vô địch trong lời thoại.
 
-### Video dài 12/12: Đánh đôi thắng ngay: 4 quy tắc vị trí
+### Video dài 12/12: Đánh cầu lông đôi thắng ngay: 4 quy tắc vị trí
 
 **Thumbnail:** sơ đồ sân với 2 người, mũi tên đỏ, chữ "ĐỨNG SAI?"
 
@@ -108,10 +111,10 @@ Tuần này có thử thách để người xem quay video tập và gắn kênh
 - **20–30s:** so sánh có và không có bước đệm, đếm thời gian ra cầu.
 - **Kết:** "Bạn có nhún chân không? Thử và bình luận cảm nhận."
 
-### Shorts 17/12: Lùi về cuối sân đúng cách trong 3 bước
+### Shorts 17/12: Vì sao bạn luôn chậm khi lùi về cuối sân?
 
-- **0–3s:** cảnh chạy lùi thẳng rồi ngã. "Đừng bao giờ lùi kiểu này."
-- **3–20s:** "Xoay người nghiêng, bước đệm chéo, bước cuối và đánh. 3 bước là tới cuối sân."
+- **0–3s:** cảnh chạy lùi thẳng rồi trễ cầu. "Vì sao lần nào lùi về cuối sân bạn cũng trễ?"
+- **3–20s:** "Vì bạn chạy lùi thẳng. Hãy xoay người nghiêng, bước đệm chéo, bước cuối và đánh. 3 bước là tới cuối sân."
 - **20–30s:** quay từ trên cao, đánh số từng bước.
 - **Kết:** "Thứ Bảy có bài tập bộ chân đầy đủ, theo dõi để không bỏ lỡ."
 
@@ -142,10 +145,10 @@ Tuần này có thử thách để người xem quay video tập và gắn kênh
 
 Video chọn vợt thường nhiều bình luận tranh luận nhất, và Shorts cuối tháng tổng kết hành trình để giữ chân người xem.
 
-### Shorts 22/12: Căng dây bao nhiêu kg là vừa?
+### Shorts 22/12: Vì sao vợt cầu lông căng càng cao càng khó đánh?
 
-- **0–3s:** cận máy căng vợt. "Căng 12kg hay 9kg? Đa số người chơi phong trào đang căng quá cao."
-- **3–20s:** "Người mới nên căng 9 đến 10kg: cầu đi xa hơn, đỡ đau tay. Trên 11kg chỉ hợp khi đã đánh đúng điểm ngọt."
+- **0–3s:** cận máy căng vợt. "Căng 12kg cho 'xịn' mà đánh lại yếu hơn? Đây là lý do."
+- **3–20s:** "Dây càng căng, điểm ngọt trên mặt vợt càng nhỏ. Đánh lệch một chút là cầu đi ngắn. Người mới nên căng 9 đến 10kg, trên 11kg chỉ hợp khi đã đánh trúng điểm ngọt đều."
 - **20–30s:** so sánh độ xa cầu giữa hai vợt căng khác nhau.
 - **Kết:** "Vợt bạn đang căng mấy kg? Bình luận số nhé."
 
@@ -156,7 +159,7 @@ Video chọn vợt thường nhiều bình luận tranh luận nhất, và Short
 - **20–30s:** quay chậm 3 cú bỏ nhỏ đẹp.
 - **Kết:** "Thứ Bảy này mình giúp bạn chọn vợt, bình luận vợt bạn đang dùng để mình nhận xét."
 
-### Video dài 26/12: Chọn vợt đầu nặng, cân bằng hay nhẹ đầu?
+### Video dài 26/12: Chọn vợt cầu lông: đầu nặng, cân bằng hay nhẹ đầu?
 
 **Thumbnail:** 3 cây vợt xếp cạnh nhau, dấu hỏi lớn, chữ "CHỌN SAI?"
 
